@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Renascimento | Arte, Ciência e Humanismo</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="particles-container">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fas fa-palette"></i>
+                    <span>Renascimento</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#about">Sobre</a></li>
+                    <li><a href="#timeline">História</a></li>
+                    <li><a href="#gallery">Galeria</a></li>
+                    <li><a href="#science">Ciência</a></li>
+                    <li><a href="#legacy">Legado</a></li>
+                    <li><a href="#quiz">Quiz</a></li>
+                    <li><a href="#contact">Contato</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-background">
+                <img src="upload/search_images/yYBvoinJ5jUI.jpg" alt="Renascimento Cultural" class="hero-bg-image">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-content">
+                <div class="container">
+                    <div class="hero-text">
+                        <h1 class="hero-title">Explore o <span class="highlight">Renascimento</span></h1>
+                        <p class="hero-description">Descubra o período que revolucionou a arte, a ciência e o pensamento humano através de uma jornada interativa pelos séculos XV e XVI</p>
+                        <div class="hero-buttons">
+                            <button class="btn btn-primary" onclick="scrollToSection('timeline')">
+                                <i class="fas fa-play"></i>
+                                Começar Jornada
+                            </button>
+                            <button class="btn btn-outline" onclick="scrollToSection('quiz')">
+                                <i class="fas fa-question-circle"></i>
+                                Fazer Quiz
+                            </button>
+                        </div>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="300">0</div>
+                            <div class="stat-label">Anos de História</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="20">0</div>
+                            <div class="stat-label">Grandes Mestres</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="100">0</div>
+                            <div class="stat-label">Obras Imortais</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Arte vs Ciência</h2>
+                    <p>Duas faces de uma mesma revolução cultural</p>
+                </div>
+                <div class="comparison-container">
+                    <div class="comparison-card art">
+                        <div class="card-header">
+                            <div class="card-icon">
+                                <i class="fas fa-palette"></i>
+                            </div>
+                            <h3>Arte Renascentista</h3>
+                            <span class="period">Séc. XIV - XVI</span>
+                        </div>
+                        <div class="card-image">
+                            <img src="upload/search_images/Y23w9zVLesNb.jpg" alt="Arte Renascentista">
+                        </div>
+                        <div class="card-content">
+                            <div class="feature">
+                                <i class="fas fa-eye"></i>
+                                <div>
+                                    <h4>Perspectiva</h4>
+                                    <p>Técnica revolucionária de profundidade</p>
+                                </div>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-user"></i>
+                                <div>
+                                    <h4>Humanismo</h4>
+                                    <p>Valorização da figura humana</p>
+                                </div>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-paint-brush"></i>
+                                <div>
+                                    <h4>Realismo</h4>
+                                    <p>Representação fiel da natureza</p>
+                                </div>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-lightbulb"></i>
+                                <div>
+                                    <h4>Inovação</h4>
+                                    <p>Novas técnicas e materiais</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="comparison-card science">
+                        <div class="card-header">
+                            <div class="card-icon">
+                                <i class="fas fa-microscope"></i>
+                            </div>
+                            <h3>Ciência Renascentista</h3>
+                            <span class="period">Séc. XV - XVII</span>
+                        </div>
+                        <div class="card-image">
+                            <img src="upload/search_images/RDEK5CB1EzxP.jpg" alt="Ciência Renascentista">
+                        </div>
+                        <div class="card-content">
+                            <div class="feature">
+                                <i class="fas fa-search"></i>
+                                <div>
+                                    <h4>Observação</h4>
+                                    <p>Método científico baseado na experiência</p>
+                                </div>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-cogs"></i>
+                                <div>
+                                    <h4>Invenções</h4>
+                                    <p>Telescópio, imprensa e máquinas</p>
+                                </div>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-heart"></i>
+                                <div>
+                                    <h4>Anatomia</h4>
+                                    <p>Estudo científico do corpo humano</p>
+                                </div>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-globe"></i>
+                                <div>
+                                    <h4>Astronomia</h4>
+                                    <p>Nova visão do universo</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="timeline" class="timeline-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Linha do Tempo</h2>
+                    <p>Principais eventos e personagens do Renascimento</p>
+                </div>
+                <div class="timeline-container">
+                    <div class="timeline-line"></div>
+                    <div class="timeline-events">
+                        <div class="timeline-event art" data-year="1304">
+                            <div class="event-marker"></div>
+                            <div class="event-content">
+                                <div class="event-date">1304-1374</div>
+                                <h3>Francesco Petrarca</h3>
+                                <p>Considerado o "Pai do Humanismo", inicia o movimento de valorização dos clássicos</p>
+                                <div class="event-tag art-tag">Humanismo</div>
+                            </div>
+                        </div>
+
+                        <div class="timeline-event art" data-year="1420">
+                            <div class="event-marker"></div>
+                            <div class="event-content">
+                                <div class="event-date">1420</div>
+                                <h3>Brunelleschi e a Perspectiva</h3>
+                                <p>Filippo Brunelleschi desenvolve as leis da perspectiva linear</p>
+                                <div class="event-tag art-tag">Arte</div>
+                            </div>
+                        </div>
+
+                        <div class="timeline-event science" data-year="1440">
+                            <div class="event-marker"></div>
+                            <div class="event-content">
+                                <div class="event-date">1440</div>
+                                <h3>Imprensa de Gutenberg</h3>
+                                <p>Johannes Gutenberg inventa a imprensa, revolucionando a difusão do conhecimento</p>
+                                <div class="event-tag science-tag">Ciência</div>
+                            </div>
+                        </div>
+
+                        <div class="timeline-event art" data-year="1452">
+                            <div class="event-marker"></div>
+                            <div class="event-content">
+                                <div class="event-date">1452-1519</div>
+                                <h3>Leonardo da Vinci</h3>
+                                <p>O gênio universal: artista, inventor, cientista e anatomista</p>
+                                <div class="event-tag art-tag">Arte</div>
+                            </div>
+                        </div>
+
+                        <div class="timeline-event art" data-year="1475">
+                            <div class="event-marker"></div>
+                            <div class="event-content">
+                                <div class="event-date">1475-1564</div>
+                                <h3>Michelangelo Buonarroti</h3>
+                                <p>Mestre da escultura e pintura, criador da Capela Sistina</p>
+                                <div class="event-tag art-tag">Arte</div>
+                            </div>
+                        </div>
+
+                        <div class="timeline-event art" data-year="1483">
+                            <div class="event-marker"></div>
+                            <div class="event-content">
+                                <div class="event-date">1483-1520</div>
+                                <h3>Rafael Sanzio</h3>
+                                <p>O mestre da harmonia e perfeição nas artes</p>
+                                <div class="event-tag art-tag">Arte</div>
+                            </div>
+                        </div>
+
+                        <div class="timeline-event science" data-year="1543">
+                            <div class="event-marker"></div>
+                            <div class="event-content">
+                                <div class="event-date">1543</div>
+                                <h3>Copérnico e o Heliocentrismo</h3>
+                                <p>Nicolau Copérnico propõe que a Terra gira em torno do Sol</p>
+                                <div class="event-tag science-tag">Ciência</div>
+                            </div>
+                        </div>
+
+                        <div class="timeline-event science" data-year="1609">
+                            <div class="event-marker"></div>
+                            <div class="event-content">
+                                <div class="event-date">1609</div>
+                                <h3>Galileu e o Telescópio</h3>
+                                <p>Galileu Galilei aperfeiçoa o telescópio e observa as luas de Júpiter</p>
+                                <div class="event-tag science-tag">Ciência</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="gallery-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Galeria de Arte</h2>
+                    <p>Obras-primas do Renascimento</p>
+                </div>
+                <div class="gallery-filters">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="painting">Pintura</button>
+                    <button class="filter-btn" data-filter="sculpture">Escultura</button>
+                    <button class="filter-btn" data-filter="architecture">Arquitetura</button>
+                </div>
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-category="painting" onclick="openModal('monalisa')">
+                        <div class="gallery-image">
+                            <img src="upload/search_images/fynoJ7Avmkpe.jpg" alt="Mona Lisa">
+                            <div class="gallery-overlay">
+                                <div class="overlay-content">
+                                    <h3>Mona Lisa</h3>
+                                    <p>Leonardo da Vinci (1503-1519)</p>
+                                    <div class="gallery-tags">
+                                        <span class="tag">Pintura</span>
+                                        <span class="tag">Leonardo</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="painting" onclick="openModal('sistina')">
+                        <div class="gallery-image">
+                            <img src="upload/search_images/qRavlsjD2hmQ.jpg" alt="Capela Sistina">
+                            <div class="gallery-overlay">
+                                <div class="overlay-content">
+                                    <h3>Capela Sistina</h3>
+                                    <p>Michelangelo (1508-1512)</p>
+                                    <div class="gallery-tags">
+                                        <span class="tag">Pintura</span>
+                                        <span class="tag">Michelangelo</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="sculpture" onclick="openModal('pieta')">
+                        <div class="gallery-image">
+                            <img src="upload/search_images/97bA7V07fMj7.jpg" alt="Pietà">
+                            <div class="gallery-overlay">
+                                <div class="overlay-content">
+                                    <h3>Pietà</h3>
+                                    <p>Michelangelo (1498-1499)</p>
+                                    <div class="gallery-tags">
+                                        <span class="tag">Escultura</span>
+                                        <span class="tag">Michelangelo</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="painting" onclick="openModal('escola')">
+                        <div class="gallery-image">
+                            <img src="upload/search_images/wOKWtmqd9RvD.jpg" alt="Escola de Atenas">
+                            <div class="gallery-overlay">
+                                <div class="overlay-content">
+                                    <h3>Escola de Atenas</h3>
+                                    <p>Rafael (1509-1511)</p>
+                                    <div class="gallery-tags">
+                                        <span class="tag">Pintura</span>
+                                        <span class="tag">Rafael</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="painting" onclick="openModal('vitruviano')">
+                        <div class="gallery-image">
+                            <img src="upload/search_images/n8NM2op3NOf1.jpg" alt="Homem Vitruviano">
+                            <div class="gallery-overlay">
+                                <div class="overlay-content">
+                                    <h3>Homem Vitruviano</h3>
+                                    <p>Leonardo da Vinci (1490)</p>
+                                    <div class="gallery-tags">
+                                        <span class="tag">Desenho</span>
+                                        <span class="tag">Leonardo</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="painting" onclick="openModal('madonna')">
+                        <div class="gallery-image">
+                            <img src="upload/search_images/0Uddpaax0xPU.jpg" alt="Madonna">
+                            <div class="gallery-overlay">
+                                <div class="overlay-content">
+                                    <h3>Madonna del Granduca</h3>
+                                    <p>Rafael (1505)</p>
+                                    <div class="gallery-tags">
+                                        <span class="tag">Pintura</span>
+                                        <span class="tag">Rafael</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="architecture" onclick="openModal('pantheon')">
+                        <div class="gallery-image">
+                            <img src="upload/search_images/UplzZPrJh0lS.jpg" alt="Pantheon">
+                            <div class="gallery-overlay">
+                                <div class="overlay-content">
+                                    <h3>Pantheon</h3>
+                                    <p>Arquitetura Renascentista</p>
+                                    <div class="gallery-tags">
+                                        <span class="tag">Arquitetura</span>
+                                        <span class="tag">Roma</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="architecture" onclick="openModal('basilica')">
+                        <div class="gallery-image">
+                            <img src="upload/search_images/iBFUUMLUbILr.jpg" alt="Basílica">
+                            <div class="gallery-overlay">
+                                <div class="overlay-content">
+                                    <h3>Basílica de São Pedro</h3>
+                                    <p>Arquitetura Renascentista</p>
+                                    <div class="gallery-tags">
+                                        <span class="tag">Arquitetura</span>
+                                        <span class="tag">Vaticano</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="painting" onclick="openModal('nascimento')">
+                        <div class="gallery-image">
+                            <img src="upload/search_images/DQPM74RGOgOL.jpg" alt="O Nascimento de Vênus">
+                            <div class="gallery-overlay">
+                                <div class="overlay-content">
+                                    <h3>O Nascimento de Vênus</h3>
+                                    <p>Sandro Botticelli (1484-1486)</p>
+                                    <div class="gallery-tags">
+                                        <span class="tag">Pintura</span>
+                                        <span class="tag">Botticelli</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="science" class="science-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Ciência e Invenções</h2>
+                    <p>Descobertas que mudaram o mundo</p>
+                </div>
+                <div class="science-grid">
+                    <div class="science-card" onclick="expandCard(this)">
+                        <div class="card-icon">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <h3>Telescópio</h3>
+                        <p>Galileu aperfeiçoou o telescópio em 1609, permitindo observações astronômicas revolucionárias</p>
+                        <div class="card-image">
+                            <img src="upload/search_images/6uPMRwYktkU7.jpg" alt="Telescópio de Galileu">
+                        </div>
+                        <div class="card-details">
+                            <p>Com seu telescópio, Galileu descobriu as luas de Júpiter, as fases de Vênus e comprovou o modelo heliocêntrico de Copérnico.</p>
+                        </div>
+                    </div>
+
+                    <div class="science-card" onclick="expandCard(this)">
+                        <div class="card-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3>Anatomia</h3>
+                        <p>Leonardo da Vinci e Andreas Vesalius revolucionaram o estudo do corpo humano</p>
+                        <div class="card-image">
+                            <img src="upload/search_images/kKEQ8UFPRoFB.jpg" alt="Estudos anatômicos">
+                        </div>
+                        <div class="card-details">
+                            <p>Através de dissecações detalhadas, eles corrigiram erros milenares e estabeleceram as bases da medicina moderna.</p>
+                        </div>
+                    </div>
+
+                    <div class="science-card" onclick="expandCard(this)">
+                        <div class="card-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h3>Perspectiva</h3>
+                        <p>Brunelleschi desenvolveu as leis matemáticas da perspectiva linear</p>
+                        <div class="card-image">
+                            <img src="upload/search_images/SM7rObFVZYC6.jpeg" alt="Perspectiva renascentista">
+                        </div>
+                        <div class="card-details">
+                            <p>Esta técnica revolucionou a arte, permitindo representações tridimensionais realistas em superfícies bidimensionais.</p>
+                        </div>
+                    </div>
+
+                    <div class="science-card" onclick="expandCard(this)">
+                        <div class="card-icon">
+                            <i class="fas fa-print"></i>
+                        </div>
+                        <h3>Imprensa</h3>
+                        <p>Gutenberg inventou a imprensa de tipos móveis por volta de 1440</p>
+                        <div class="card-image">
+                            <img src="upload/search_images/RDEK5CB1EzxP.jpg" alt="Imprensa de Gutenberg">
+                        </div>
+                        <div class="card-details">
+                            <p>Esta invenção democratizou o conhecimento, permitindo a produção em massa de livros e a difusão das ideias renascentistas.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="legacy" class="legacy-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Legado Cultural</h2>
+                    <p>A influência do Renascimento até os dias de hoje</p>
+                </div>
+                <div class="legacy-content">
+                    <div class="legacy-item">
+                        <div class="legacy-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3>Educação Humanística</h3>
+                        <p>O modelo educacional renascentista, baseado nas humanidades e no pensamento crítico, ainda influencia nossos sistemas educacionais modernos.</p>
+                        <div class="legacy-image">
+                            <img src="upload/search_images/178iVqdmiElw.jpg" alt="Educação Humanística">
+                        </div>
+                    </div>
+                    <div class="legacy-item">
+                        <div class="legacy-icon">
+                            <i class="fas fa-flask"></i>
+                        </div>
+                        <h3>Método Científico</h3>
+                        <p>A abordagem empírica e experimental desenvolvida no Renascimento é a base da ciência moderna e da revolução tecnológica.</p>
+                        <div class="legacy-image">
+                            <img src="upload/search_images/oRJIXIGIyVpH.jpg" alt="Método Científico">
+                        </div>
+                    </div>
+                    <div class="legacy-item">
+                        <div class="legacy-icon">
+                            <i class="fas fa-balance-scale"></i>
+                        </div>
+                        <h3>Direitos Humanos</h3>
+                        <p>O humanismo renascentista plantou as sementes dos conceitos modernos de dignidade humana e direitos individuais.</p>
+                        <div class="legacy-image">
+                            <img src="upload/search_images/v2NtuL5nD3aD.jpg" alt="Direitos Humanos">
+                        </div>
+                    </div>
+                    <div class="legacy-item">
+                        <div class="legacy-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3>Arte e Estética</h3>
+                        <p>As técnicas e princípios artísticos do Renascimento continuam a influenciar a arte, arquitetura e design contemporâneos.</p>
+                        <div class="legacy-image">
+                            <img src="upload/search_images/fVgohwzhfrWD.jpg" alt="Arte e Estética">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="quiz" class="quiz-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Quiz do Renascimento</h2>
+                    <p>Descubra qual personalidade renascentista você seria</p>
+                </div>
+                <div class="quiz-container">
+                    <div id="quiz-start" class="quiz-start active">
+                        <div class="quiz-intro">
+                            <h3>Teste seus conhecimentos sobre o Renascimento</h3>
+                            <p>Responda às perguntas e descubra qual grande mestre renascentista mais se parece com você!</p>
+                            <button class="btn btn-primary" onclick="startQuiz()">
+                                <i class="fas fa-play"></i>
+                                Começar Quiz
+                            </button>
+                        </div>
+                    </div>
+
+                    <div id="quiz-questions" class="quiz-questions">
+                        <div class="quiz-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill"></div>
+                            </div>
+                            <span class="progress-text">Pergunta <span id="current-question">1</span> de <span id="total-questions">5</span></span>
+                        </div>
+                        <div class="question-content">
+                            <h3 id="question-text"></h3>
+                            <div id="question-options" class="question-options"></div>
+                        </div>
+                        <button id="next-btn" class="btn btn-primary" onclick="nextQuestion()" style="display: none;">
+                            <i class="fas fa-arrow-right"></i>
+                            Próxima
+                        </button>
+                    </div>
+
+                    <div id="quiz-result" class="quiz-result">
+                        <div class="result-content">
+                            <img id="result-img" src="" alt="Resultado">
+                            <h3 id="result-title"></h3>
+                            <p id="result-description"></p>
+                            <div class="result-traits">
+                                <h4>Suas características:</h4>
+                                <div id="result-traits-list"></div>
+                            </div>
+                            <div class="result-actions">
+                                <button class="btn btn-primary" onclick="shareResult()">
+                                    <i class="fas fa-share"></i>
+                                    Compartilhar
+                                </button>
+                                <button class="btn btn-outline" onclick="restartQuiz()">
+                                    <i class="fas fa-redo"></i>
+                                    Refazer Quiz
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Entre em Contato</h2>
+                    <p>Compartilhe suas descobertas sobre o Renascimento</p>
+                </div>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>Explore Mais</h3>
+                        <p>Continue sua jornada pelo Renascimento através de nossos recursos educacionais e culturais.</p>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>contato@renascimento.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+55 (11) 1234-5678</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>São Paulo, Brasil</span>
+                        </div>
+                        <div class="contact-image">
+                            <img src="upload/search_images/ZjE6R9REeBKn.jpg" alt="Cidade Renascentista">
+                        </div>
+                    </div>
+                    <div class="contact-form">
+                        <form>
+                            <div class="form-group">
+                                <input type="text" placeholder="Seu nome" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" placeholder="Seu email" required>
+                            </div>
+                            <div class="form-group">
+                                <textarea placeholder="Sua mensagem" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-paper-plane"></i>
+                                Enviar Mensagem
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="monalisa" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('monalisa')">&times;</span>
+            <div class="modal-body">
+                <img src="upload/search_images/fynoJ7Avmkpe.jpg" alt="Mona Lisa">
+                <div class="modal-info">
+                    <h2>Mona Lisa</h2>
+                    <p><strong>Artista:</strong> Leonardo da Vinci</p>
+                    <p><strong>Período:</strong> 1503-1519</p>
+                    <p><strong>Técnica:</strong> Óleo sobre madeira</p>
+                    <p>A Mona Lisa é talvez a pintura mais famosa do mundo. O sorriso enigmático e a técnica do sfumato de Leonardo criaram uma obra-prima atemporal que continua a fascinar espectadores cinco séculos depois.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="sistina" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('sistina')">&times;</span>
+            <div class="modal-body">
+                <img src="upload/search_images/qRavlsjD2hmQ.jpg" alt="Capela Sistina">
+                <div class="modal-info">
+                    <h2>Capela Sistina</h2>
+                    <p><strong>Artista:</strong> Michelangelo Buonarroti</p>
+                    <p><strong>Período:</strong> 1508-1512</p>
+                    <p><strong>Técnica:</strong> Afresco</p>
+                    <p>O teto da Capela Sistina é considerado uma das maiores realizações da arte ocidental. Michelangelo pintou mais de 300 figuras em uma superfície de 500 metros quadrados, criando uma narrativa visual épica da criação.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="pieta" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('pieta')">&times;</span>
+            <div class="modal-body">
+                <img src="upload/search_images/97bA7V07fMj7.jpg" alt="Pietà">
+                <div class="modal-info">
+                    <h2>Pietà</h2>
+                    <p><strong>Artista:</strong> Michelangelo Buonarroti</p>
+                    <p><strong>Período:</strong> 1498-1499</p>
+                    <p><strong>Material:</strong> Mármore de Carrara</p>
+                    <p>A Pietà é uma obra-prima da escultura renascentista que retrata a Virgem Maria segurando o corpo de Cristo. A perfeição técnica e a expressão emocional fazem desta uma das esculturas mais admiradas da história.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="escola" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('escola')">&times;</span>
+            <div class="modal-body">
+                <img src="upload/search_images/wOKWtmqd9RvD.jpg" alt="Escola de Atenas">
+                <div class="modal-info">
+                    <h2>Escola de Atenas</h2>
+                    <p><strong>Artista:</strong> Rafael Sanzio</p>
+                    <p><strong>Período:</strong> 1509-1511</p>
+                    <p><strong>Técnica:</strong> Afresco</p>
+                    <p>A Escola de Atenas representa o ideal renascentista de harmonia entre filosofia clássica e arte cristã. Rafael retratou os grandes filósofos da antiguidade em uma arquitetura perfeita, simbolizando a busca pelo conhecimento.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="vitruviano" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('vitruviano')">&times;</span>
+            <div class="modal-body">
+                <img src="upload/search_images/n8NM2op3NOf1.jpg" alt="Homem Vitruviano">
+                <div class="modal-info">
+                    <h2>Homem Vitruviano</h2>
+                    <p><strong>Artista:</strong> Leonardo da Vinci</p>
+                    <p><strong>Período:</strong> 1490</p>
+                    <p><strong>Técnica:</strong> Desenho a pena e tinta</p>
+                    <p>O Homem Vitruviano simboliza a perfeita proporção humana e a harmonia entre arte e ciência. Este desenho icônico representa o ideal renascentista do homem como medida de todas as coisas.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="madonna" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('madonna')">&times;</span>
+            <div class="modal-body">
+                <img src="upload/search_images/0Uddpaax0xPU.jpg" alt="Madonna">
+                <div class="modal-info">
+                    <h2>Madonna del Granduca</h2>
+                    <p><strong>Artista:</strong> Rafael Sanzio</p>
+                    <p><strong>Período:</strong> 1505</p>
+                    <p><strong>Técnica:</strong> Óleo sobre madeira</p>
+                    <p>Esta Madonna exemplifica a graça e serenidade características de Rafael. A composição equilibrada e a expressão terna demonstram a maestria do artista em retratar a maternidade divina.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="pantheon" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('pantheon')">&times;</span>
+            <div class="modal-body">
+                <img src="upload/search_images/UplzZPrJh0lS.jpg" alt="Pantheon">
+                <div class="modal-info">
+                    <h2>Pantheon</h2>
+                    <p><strong>Período:</strong> Arquitetura Renascentista</p>
+                    <p><strong>Local:</strong> Roma, Itália</p>
+                    <p><strong>Estilo:</strong> Neoclássico Renascentista</p>
+                    <p>O Pantheon representa a síntese perfeita entre a arquitetura clássica e os ideais renascentistas. Sua cúpula e proporções harmoniosas influenciaram gerações de arquitetos.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="basilica" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('basilica')">&times;</span>
+            <div class="modal-body">
+                <img src="upload/search_images/iBFUUMLUbILr.jpg" alt="Basílica">
+                <div class="modal-info">
+                    <h2>Basílica de São Pedro</h2>
+                    <p><strong>Período:</strong> 1506-1626</p>
+                    <p><strong>Local:</strong> Vaticano</p>
+                    <p><strong>Arquitetos:</strong> Bramante, Michelangelo, Bernini</p>
+                    <p>A Basílica de São Pedro é uma das maiores realizações da arquitetura renascentista. Sua cúpula, projetada por Michelangelo, tornou-se um símbolo da grandeza artística do período.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="nascimento" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('nascimento')">&times;</span>
+            <div class="modal-body">
+                <img src="upload/search_images/DQPM74RGOgOL.jpg" alt="O Nascimento de Vênus">
+                <div class="modal-info">
+                    <h2>O Nascimento de Vênus</h2>
+                    <p><strong>Artista:</strong> Sandro Botticelli</p>
+                    <p><strong>Período:</strong> 1484-1486</p>
+                    <p><strong>Técnica:</strong> Têmpera sobre tela</p>
+                    <p>Esta obra-prima de Botticelli representa o renascimento da mitologia clássica na arte. A beleza idealizada de Vênus e a composição harmoniosa exemplificam os ideais estéticos do Renascimento florentino.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
+
